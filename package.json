@@ -8,9 +8,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "vite dev --port 3000",
-    "build": "vite build",
-    "start": "node .output/server/index.mjs",
+    "dev": "node init && vite dev --port 3000",
+    "build": "node init && vite build",
+    "start": "node init && node .output/server/index.mjs",
     "preview": "vite preview",
     "routes:generate": "tsr generate",
     "typecheck": "tsc --noEmit",
